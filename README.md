@@ -1,24 +1,337 @@
-GyanSetu Practice Engine
+# GyanSetu Practice Engine
 
-Topic:
-Class 10 Mathematics - Quadratic Equations
+### Class 10 Mathematics – Quadratic Equations
 
-Features:
-- Cheat Sheet
-- 40 Board-Style Questions
-- Marks Classification
-- Hot Question Indicators
-- Text Input
-- Voice Input
-- Photo Upload
-- Instant Feedback
-- Teacher & Parent Report
+---
 
-Prototype Features:
-- Rule-based grading
-- Mocked weak-area analysis
+# 1. Introduction
 
-Future Work:
-- AI step-wise grading
-- OCR for handwritten answers
-- Adaptive revision engine
+GyanSetu (ज्ञान सेतु – Bridge of Knowledge) is a prototype web-based learning platform designed to help students prepare for board examinations through structured practice and instant feedback.
+
+This implementation focuses on the **Class 10 Mathematics topic: Quadratic Equations**. The platform provides a topic-wise cheat sheet, board-style practice questions, multiple answer input methods, automatic evaluation, and performance reporting for teachers and parents.
+
+The objective of this prototype is to demonstrate how technology can support personalized learning, continuous assessment, and performance monitoring.
+
+---
+
+# 2. Objectives
+
+The main objectives of the project are:
+
+* To provide topic-wise board examination practice.
+* To enable students to answer questions using multiple input methods.
+* To provide instant feedback after question submission.
+* To track student performance and generate reports.
+* To identify strong and weak learning areas.
+
+---
+
+# 3. Features Implemented
+
+## 3.1 Cheat Sheet
+
+A quick revision section containing:
+
+* Standard form of a quadratic equation
+* Discriminant formula
+* Nature of roots
+* Quadratic formula
+* Sum and product of roots
+
+---
+
+## 3.2 Question Bank
+
+The system contains:
+
+* 40 board-style questions
+* Questions categorized into:
+
+  * 1 Mark
+  * 2 Marks
+  * 3 Marks
+  * 4 Marks
+
+---
+
+## 3.3 Importance Tags
+
+Questions are labeled based on importance:
+
+* Hot Questions
+* Important Questions
+
+These tags help students identify frequently asked concepts.
+
+---
+
+## 3.4 Multiple Answer Input Methods
+
+The platform supports:
+
+### Text Input
+
+Students can type answers directly.
+
+### Voice Input
+
+Students can speak answers using the browser's Speech Recognition feature.
+
+### Photo Upload
+
+Students can upload images of handwritten solutions for preview.
+
+---
+
+## 3.5 Instant Evaluation
+
+The system automatically evaluates submitted answers and provides:
+
+* Correct Answer Feedback
+* Incorrect Answer Feedback
+
+---
+
+## 3.6 Performance Tracking
+
+The system maintains:
+
+* Number of attempted questions
+* Number of correct answers
+* Number of incorrect answers
+* Overall score
+
+---
+
+## 3.7 Teacher and Parent Report
+
+A performance report is generated containing:
+
+* Total Questions Attempted
+* Correct Answers
+* Incorrect Answers
+* Percentage Score
+* Strong Areas
+* Weak Areas
+
+---
+
+# 4. Technology Stack
+
+## Frontend Technologies
+
+* HTML5
+* CSS3
+* JavaScript
+
+## Backend Technology
+
+* Python
+* Flask Framework
+
+## Data Storage
+
+* JSON
+
+## Browser APIs
+
+* Web Speech API (Voice Input)
+
+---
+
+# 5. Software Requirements
+
+The following software is required to run the project:
+
+| Software    | Version       |
+| ----------- | ------------- |
+| Python      | 3.10 or above |
+| Flask       | Latest        |
+| Web Browser | Chrome / Edge |
+| VS Code     | Recommended   |
+
+---
+
+# 6. Project Structure
+
+```text
+GyanSetu-Practice-Engine
+│
+├── app.py
+├── questions.json
+│
+├── templates
+│   └── index.html
+│
+├── static
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
+```
+
+---
+
+# 7. Installation Guide
+
+## Step 1: Download the Project
+
+Clone the repository:
+
+```bash
+git clone <repository-link>
+```
+
+Alternatively, download and extract the ZIP file.
+
+---
+
+## Step 2: Open the Project Directory
+
+```bash
+cd GyanSetu-Practice-Engine
+```
+
+---
+
+## Step 3: Create a Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+---
+
+## Step 4: Activate the Virtual Environment
+
+### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+---
+
+## Step 5: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+# 8. Dependencies
+
+The project uses the following dependency:
+
+### requirements.txt
+
+```text
+Flask
+```
+
+---
+
+# 9. Running the Application
+
+Start the Flask server using:
+
+```bash
+python app.py
+```
+
+The terminal should display:
+
+```text
+* Running on http://127.0.0.1:5000
+```
+
+---
+
+# 10. Accessing the Application
+
+Open a web browser and navigate to:
+
+```text
+http://127.0.0.1:5000
+```
+
+The GyanSetu Practice Engine homepage will be displayed.
+
+---
+
+# 11. Usage Instructions
+
+## Attempting Questions
+
+1. Read the question carefully.
+2. Enter the answer using:
+
+   * Typing
+   * Voice Input
+   * Photo Upload
+3. Click the **Submit** button.
+4. View the feedback generated by the system.
+
+---
+
+## Using Voice Input
+
+1. Click the **🎤 Speak Answer** button.
+2. Allow microphone access.
+3. Speak the answer clearly.
+4. The recognized text will automatically appear in the answer field.
+
+---
+
+## Uploading a Handwritten Answer
+
+1. Click **Choose File**.
+2. Select an image from the device.
+3. The uploaded image will be displayed as a preview.
+
+---
+
+## Generating Reports
+
+1. Attempt one or more questions.
+2. Click **Generate Teacher & Parent Report**.
+3. Review the generated performance summary.
+
+---
+
+# 12. Current Prototype Scope
+
+The following features have been successfully implemented:
+
+* Cheat Sheet
+* 40 Board-Style Questions
+* Marks Classification
+* Importance Tags
+* Text Input
+* Voice Input
+* Photo Upload and Preview
+* Instant Feedback
+* Score Tracking
+* Teacher and Parent Report Generation
+* Strong and Weak Area Identification
+
+---
+
+# 13. Future Enhancements
+
+The following features are proposed for future development:
+
+* AI-Based Step-wise Grading
+* Handwriting Recognition (OCR)
+* Adaptive Question Recommendation
+* Personalized Learning Paths
+* Teacher Dashboard
+* Parent Notifications
+* Advanced Learning Analytics
+
+---
+
+# 14. Conclusion
+
+The GyanSetu Practice Engine prototype demonstrates a practical approach to board examination preparation through structured practice, multiple answer input methods, instant evaluation, and performance reporting. The system provides a foundation for future AI-powered enhancements such as step-wise grading, handwriting recognition, and adaptive learning support.
