@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>GyanSetu</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>GyanSetu</h1>
+
+        <p>Bridge of Knowledge</p>
+
+    </header>
+
+    <section class="hero">
+
+        <h2>Class 10 Maths</h2>
+
+        <h3>Quadratic Equations</h3>
+
+        <p>
+            Practice board-style questions with instant feedback.
+        </p>
+
+    </section>
+
+    <section class="cheatsheet">
+
+        <h2>Quick Cheat Sheet</h2>
+
+        <div class="card">
+
+            <h3>Standard Form</h3>
+
+            <p>
+                ax² + bx + c = 0
+            </p>
+
+            <h3>Discriminant</h3>
+
+            <p>
+                D = b² − 4ac
+            </p>
+
+            <h3>Nature of Roots</h3>
+
+            <ul>
+                <li>D > 0 → Two distinct real roots</li>
+                <li>D = 0 → Equal roots</li>
+                <li>D < 0 → No real roots</li>
+            </ul>
+
+            <h3>Quadratic Formula</h3>
+
+            <p>
+                x = (-b ± √(b² − 4ac)) / 2a
+            </p>
+
+            <h3>Sum of Roots</h3>
+
+            <p>
+                α + β = -b/a
+            </p>
+
+            <h3>Product of Roots</h3>
+
+            <p>
+                αβ = c/a
+            </p>
+
+        </div>
+
+    </section>
+    <div id="score-board">
+
+      <h2>
+        Score: <span id="score">0</span>
+      </h2>
+
+    </div>
+    <div class="report-section">
+
+       <button onclick="generateReport()">
+          Generate Teacher & Parent Report
+       </button>
+
+       <div id="report"></div>
+
+    </div>
+    <section class="questions">
+
+        <h2>Practice Questions</h2>
+
+        {% for q in questions %}
+
+        <div class="question-card"
+        data-answer="{{ q.answer }}">
+
+            <h3>
+                Question {{ q.id }}
+            </h3>
+
+            <p>
+                {{ q.question }}
+            </p>
+
+            <p>
+                Marks: {{ q.marks }}
+            </p>
+
+            <p>
+                🔥 {{ q.importance }}
+            </p>
+
+            <textarea
+                class="answer-box"
+                rows="4"
+                cols="40"
+                placeholder="Type your answer here">
+            </textarea>
+            <br><br>
+
+            <button onclick="startVoice(this)">
+               🎤 Speak Answer
+            </button>
+            <br><br>
+
+            <input
+                type="file"
+                accept="image/*"
+                onchange="previewImage(this)">
+
+            <br><br>
+
+            <img
+                class="preview-image"
+                width="200"
+                style="display:none;">
+
+            <button onclick="checkAnswer(this)">
+                Submit
+            </button>
+
+            <p class="result"></p>
+
+        </div>
+
+        {% endfor %}
+
+    </section>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>
